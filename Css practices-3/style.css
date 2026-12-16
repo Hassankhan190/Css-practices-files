@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color: blue;
+    --font-size:30px;
+}
+@font-face {
+    font-family:roboto;
+    src: url(@import url('https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Mogra&family=Oswald:wght@200..700&family=Playwrite+IT+Trad:wght@100..400&family=Protest+Guerrilla&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Zeyada&display=swap'););
+}
+
+body{
+    /* background-image: url(https://static.vecteezy.com/system/resources/thumbnails/046/238/351/small/a-3d-cartoon-character-in-a-magical-forest-scene-photo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; */
+    font-size: 1.2rem;
+}
+h1{
+      
+    /* border-style: solid;
+    border-color: blue;
+    border-width: 5px; */
+    /* border: 2px dotted red; */
+
+    /* outline-style: dotted;
+    outline-color: aqua;
+    outline-width: 5px;
+    outline-offset: 16px; */
+    /* text-align: center;
+    text-align-last: right;
+    direction: ltr; */
+    color: var(--primary-color);
+    font-size: var(--font-size);
+    text-shadow: 3px 3px 2px rgba(117, 57, 57, 0.5);
+
+     width: 50vw;
+}
+
+.box-1{
+    border: 2px solid var(--primary-color);
+    background-color: bisque;
+    padding: 0 20px 0 20px;
+    margin: 10px 0 10px 0;
+    /* box-sizing: border-box; */
+   /* white-space: nowrap; */
+   max-height: 200px;
+   overflow: auto;
+   text-align-last: center;
+   /* direction: rtl; */
+   font-family: Arial, Helvetica, sans-serif;
+   font-variant: small-caps;
+    width: 50%;
+}
+.box-2{
+    border: 2px solid var(--primary-color);
+    background-color: aquamarine;
+    padding: 10px 0 10px 0;
+    height: 200px;
+    width: 700px;
+   text-align: center;
+   overflow: auto;
+   box-shadow: 3px 3px 7px blue inset;
+   width: 50%;
+   font-size: 1em;
+}
+  
+   
+p{
+    /* text-indent: 50px;
+    line-height: 30px;
+    letter-spacing: 5px;
+    word-spacing: 10px; */
+
+    text-shadow: 3px 3px 5px rgb(102, 61, 8);
+    width: 50vw;
+    overflow: auto;
+}
+ 
+    
+/* .box-3{
+    border: 2px solid green;
+    direction: rtl;
+    unicode-bidi: bidi-override;
+    margin-top: 10px;
+    word-spacing: 10px;
+} */
+.box{
+   display: inline-block; 
+}
+h3{
+    border: 2px solid var(--primary-color);
+    display: inline;
+}
+span{
+    border:2px solid green ;
+}
+strong{
+    border: 2px solid greenyellow;
+}
+
+.image{
+    border: 2px solid red;
+    float: both;
+}
+img{
+    float: right;
+}
+.images-2{
+    float: left;
+}

@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grid-continer{
+    display: grid;
+    grid-template-areas:'header header header header header header'
+    'left-sidebar main main main main right-sidebar'
+     'left-sidebar main main main main right-sidebar';
+}
+.header{
+    height: 100px;
+    grid-area:header;
+    border: 1px solid black;
+}
+.left-sidebar{
+    height: 600px;
+    grid-area:left-sidebar;
+    border: 1px solid black;
+}
+.main{
+    height: 600px;
+    grid-area:main;
+    border: 1px solid black;
+}
+.right-sidebar{
+    height: 600px;
+    grid-area:right-sidebar;
+    border: 1px solid black;
+}

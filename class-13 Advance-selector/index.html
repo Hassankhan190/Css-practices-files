@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       div p{
+        color: red;
+       }
+       #heading>h1{
+        color: blue;
+       }
+       h1 + p{
+        color: green;
+       }
+       h2 ~ .para1{
+        color: aqua;
+       }
+
+    </style>
+</head>
+<body>
+    <div id="heading">
+        <h1>This is first heading</h1>
+        <p>This is a paragraph</p>
+        <div>
+            <h2>This is second heading</h2>
+            <p class="para1">This is a paragraph two</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos, vero!</p>
+        </div>
+        <div>
+            <h3>This is third heading</h3>
+            <p>This is a paragraph three</p>
+            <h1 class="para">this is a heading</h1>
+        </div>
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, labore.</p>
+    
+</body>
+</html>

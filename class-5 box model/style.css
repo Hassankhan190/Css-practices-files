@@ -1,0 +1,12 @@
+.First{
+    background-color: aqua;
+    width: 800px;
+}
+.Second{
+    background-color: bisque;
+    width: 800px;
+    border: 10px solid red;
+    padding: 15px;
+    box-sizing: border-box;
+}
+

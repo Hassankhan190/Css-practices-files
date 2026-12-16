@@ -1,0 +1,19 @@
+/* input:focus{
+    border: 5px solid red;
+    background-color: aqua;
+    outline: none;
+} */
+
+/* input:checked{
+    border: 5px solid blue;
+    background-color: blanchedalmond;
+} */
+
+/* input:disabled{
+    background-color: red;
+} */
+
+/* input:optional{
+    background-color: blue;
+} */
+

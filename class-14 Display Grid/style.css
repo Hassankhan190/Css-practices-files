@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.grid-continer{
+    display: grid;
+    grid-template-areas: 'header header header header'' left-sidebar main main right-sidebar';
+    grid-gap:10px;
+}
+.header{
+    height: 100px;
+    grid-area: header;
+    border: 1px solid red;
+}
+.left-sidebar{
+    height: 600px;
+    grid-area: left-sidebar;
+    border: 1px solid blue;
+}
+.main{
+    height: 600px;
+    grid-area: main;
+    border: 1px solid green;
+}
+.right-sidebar{
+    height: 600px;
+    grid-area: right-sidebar;
+    border: 1px solid palevioletred;
+}
