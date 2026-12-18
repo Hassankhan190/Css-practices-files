@@ -1,0 +1,19 @@
+/* p[title]{
+    border: 2px solid red;
+} */
+
+/* p[title^="element"]{
+    border: 2px solid blue;
+} */
+
+ /* p[title$="element"]{
+    border: 2px solid green;
+ } */
+
+ /* p[title*="element"]{
+    border: 2px solid green;
+ } */
+
+ p[title~="element"]{
+    border: 2px solid black;
+ }

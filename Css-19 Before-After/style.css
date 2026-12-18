@@ -1,0 +1,8 @@
+h1::before{
+    content: "Hello ";
+    color: red;
+}
+h1::after{
+    content: " Hassan";
+    color: blue;
+}
