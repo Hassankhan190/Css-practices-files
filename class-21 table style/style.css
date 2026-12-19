@@ -1,11 +1,25 @@
 table{
-    border: 2px solid red;
-    border-spacing: 10px;
-    /* border-collapse:collapse; */
-    vertical-align:text-bottom;
+    /* border: 2px solid #ff0000; */
+    /* border-spacing: 10px; */
+    border-collapse:collapse;
+    /* vertical-align:text-bottom; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    
 }
 tr,td,th{
-    border: 2px solid blue;
-    border-spacing: 10px;
+    border: 1px solid blue;
+    /* border-spacing: 10px; */
+    text-align: center;
 }
+th{
+    color: red;
+}
+
+
    
