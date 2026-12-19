@@ -1,0 +1,11 @@
+table{
+    border: 2px solid red;
+    border-spacing: 10px;
+    /* border-collapse:collapse; */
+    vertical-align:text-bottom;
+}
+tr,td,th{
+    border: 2px solid blue;
+    border-spacing: 10px;
+}
+   
